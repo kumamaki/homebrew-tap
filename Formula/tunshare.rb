@@ -2,18 +2,18 @@ class Tunshare < Formula
   desc "VPN sharing TUI for macOS"
   homepage "https://github.com/kumamaki/tunshare"
   license "MIT"
-  version "0.4.0"
+  version "0.5.0"
 
   depends_on :macos
 
   on_arm do
-    url "https://github.com/kumamaki/tunshare/releases/download/v0.4.0/tunshare-0.4.0-aarch64-apple-darwin.tar.gz"
-    sha256 "c6803b71e32fc472e4763c889f1456d67961c9e5c252a260536bfabb062b14fa"
+    url "https://github.com/kumamaki/tunshare/releases/download/v0.5.0/tunshare-0.5.0-aarch64-apple-darwin.tar.gz"
+    sha256 "e192cfb63bd4e2e9ef4fc928510de0a0ca841188c6bd9ac61cc4d18ca24595e8"
   end
 
   on_intel do
-    url "https://github.com/kumamaki/tunshare/releases/download/v0.4.0/tunshare-0.4.0-x86_64-apple-darwin.tar.gz"
-    sha256 "762f914b01f81d958393a0cf36be65d5a7789afcc301efa2b15230920095f16e"
+    url "https://github.com/kumamaki/tunshare/releases/download/v0.5.0/tunshare-0.5.0-x86_64-apple-darwin.tar.gz"
+    sha256 "07a1b00f7387d573277bf0db7cf99cc0529c4f0f907007ce5a5045bbd65b68ee"
   end
 
   def install
